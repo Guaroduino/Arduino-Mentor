@@ -1,0 +1,5 @@
+{
+  "name": "Arduino Mentor",
+  "description": "A Socratic pedagogical development environment (PDE) for tablets, designed to teach Arduino logic through natural language and AI mentorship.",
+  "requestFramePermissions": []
+}
